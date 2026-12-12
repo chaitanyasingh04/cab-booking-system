@@ -1,4 +1,9 @@
 # Safe Cab Booking
+## 🚀 Live Demo
+
+**Try Cab Booking System:** [Open Live Application](https://cab-booking-system-xi.vercel.app/)
+
+**Deployment:** Hosted on Vercel.
 
 A safety-focused cab booking web app built with **React, TypeScript and Material UI**. Riders can request a driver of a preferred gender, keep emergency contacts, and get SOS and location-sharing tools while a ride is in progress.
 
